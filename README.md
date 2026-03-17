@@ -309,3 +309,4 @@ npm run db:studio    # Mở Drizzle Studio (GUI xem DB)
 - **Phase 2 (AI batch)** – Thêm bảng `transcription_jobs`; worker gọi Whisper / pyannote rồi insert vào `transcript_segments`. Viewer và parser hoàn toàn tách biệt với nguồn dữ liệu.
 - **Phase 3 (Realtime)** – Thay `useMediaSync` bằng WebSocket. `TranscriptPanel` đã nhận `currentTimeMs` qua prop nên không cần refactor viewer.
 # voice-lens
+# voice-lens
